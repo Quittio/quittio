@@ -7,6 +7,8 @@ E-invoicing for PHP and Laravel. Quittio creates, validates, reads and renders e
 [Get started](getting-started.md){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Formats and profiles](formats.md){: .btn .fs-5 .mb-4 .mb-md-0 }
 
+To test Quittio before installing PHP 8.3 or the CLI validators, you can [generate or inspect a synthetic e-invoice online](https://socialistic.ai/en/skill/quittio-66bfaa?utm_source=github&utm_medium=host_page&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) (desensitized sample data only; only the documented CLI path runs KoSIT and veraPDF).
+
 ---
 
 Germany is the first market; everything country-specific (VAT rates, legal texts, XRechnung) lives in country packs, so the core stays country-neutral.

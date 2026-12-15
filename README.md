@@ -85,6 +85,8 @@ Without a format, Quittio picks one from the invoice data. For a German seller: 
 
 The invoice RE-2026-0042, created with Quittio and accepted by the KoSIT validator: [ZUGFeRD PDF (EN 16931)](https://quittio.dev/samples/RE-2026-0042.pdf), [XRechnung CII](https://quittio.dev/samples/RE-2026-0042-xrechnung-cii.xml), [XRechnung UBL](https://quittio.dev/samples/RE-2026-0042-xrechnung-ubl.xml), [Peppol BIS 3.0](https://quittio.dev/samples/RE-2026-0042-peppol.xml) and the [KoSIT report](https://quittio.dev/samples/RE-2026-0042-kosit.html) of the XRechnung.
 
+To test the workflow in the browser before installing PHP 8.3 or the CLI validators, you can [generate or check a synthetic sample e-invoice online](https://socialistic.ai/en/skill/quittio-66bfaa?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) (desensitized sample data only; only the documented CLI path runs Java 11+ KoSIT and Docker/veraPDF).
+
 ## Quick example
 
 ### PHP
